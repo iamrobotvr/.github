@@ -38,8 +38,8 @@ for j in range(26):
 
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 450" width="1500" height="450" role="img" aria-label="RoboTrainerXR: teach robots with your hands">
-<title>RoboTrainerXR</title>
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 450" width="1500" height="450" role="img" aria-label="I Am Robot: teach robots with your hands">
+<title>I Am Robot</title>
 <defs>
   <clipPath id="frame"><rect width="1500" height="450" rx="22"/></clipPath>
   <radialGradient id="pulse"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#8ff0ff"/><stop offset="1" stop-color="#18c8ff" stop-opacity="0"/></radialGradient>
@@ -52,7 +52,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
   <mask id="gm"><rect width="1500" height="450" fill="url(#gridfade)"/></mask>
   <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fd8ff" stop-opacity="0"/><stop offset="1" stop-color="#4fd8ff" stop-opacity=".16"/></linearGradient>
   <linearGradient id="ul" x1="0" x2="1"><stop offset="0" stop-color="#29c9ff"/><stop offset="1" stop-color="#2b6bff" stop-opacity="0"/></linearGradient>
-  <clipPath id="type"><rect x="80" y="262" width="0" height="60"><animate attributeName="width" values="0;760;760" keyTimes="0;.28;1" dur="9s" begin=".6s" fill="freeze" calcMode="spline" keySplines=".3 0 .4 1;0 0 1 1"/></rect></clipPath>
+  <clipPath id="type"><rect x="186" y="262" width="0" height="60"><animate attributeName="width" values="0;760;760" keyTimes="0;.28;1" dur="9s" begin=".6s" fill="freeze" calcMode="spline" keySplines=".3 0 .4 1;0 0 1 1"/></rect></clipPath>
 </defs>
 <g clip-path="url(#frame)">
   <image width="1500" height="450" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/jpeg;base64,{bg64}"/>
@@ -62,13 +62,13 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
   {''.join(parts)}
   {''.join(pulses)}
   <g clip-path="url(#type)">
-    <text x="84" y="304" font-family="{FONT}" font-size="34" font-weight="600" fill="#eaf6ff" letter-spacing=".5">Teach robots with your hands.</text>
+    <text x="190" y="304" font-family="{FONT}" font-size="34" font-weight="600" fill="#eaf6ff" letter-spacing=".5">Teach robots with your hands.</text>
   </g>
-  <rect x="86" y="318" width="0" height="3" rx="1.5" fill="url(#ul)"><animate attributeName="width" values="0;0;300" keyTimes="0;.4;1" dur="2.6s" begin=".6s" fill="freeze"/></rect>
+  <rect x="192" y="318" width="0" height="3" rx="1.5" fill="url(#ul)"><animate attributeName="width" values="0;0;300" keyTimes="0;.4;1" dur="2.6s" begin=".6s" fill="freeze"/></rect>
   <g opacity="0" font-family="{MONO}" font-size="16" letter-spacing="3" fill="#7fdcff">
     <animate attributeName="opacity" values="0;1" dur="1s" begin="2.4s" fill="freeze"/>
-    <text x="86" y="356">MIXED-REALITY GAME · META QUEST · OPEN ROBOT DATA</text>
-    <rect x="710" y="342" width="10" height="17" fill="#7fdcff"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
+    <text x="192" y="356">MIXED-REALITY GAME · META QUEST · OPEN ROBOT DATA</text>
+    <rect x="816" y="342" width="10" height="17" fill="#7fdcff"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
   </g>
 </g>
 <rect x=".5" y=".5" width="1499" height="449" rx="22" fill="none" stroke="#2a8cff" stroke-opacity=".35"/>

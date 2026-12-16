@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://robotrainerxr.github.io/"><img src="assets/hero.svg" width="100%" alt="RoboTrainerXR: teach robots with your hands"></a>
+  <a href="https://robotrainerxr.github.io/"><img src="assets/hero.svg" width="100%" alt="I Am Robot: teach robots with your hands"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/FacedancerM/RoboTrainerXR-Downloads/releases/tag/v0.8.111-code151"><img src="https://img.shields.io/badge/Meta_Quest-Free_demo-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Free Meta Quest demo"></a>
+  <a href="https://robotrainerxr.github.io/download/"><img src="https://img.shields.io/badge/Meta_Quest-Free_demo-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Free Meta Quest demo"></a>
   <a href="https://robotrainerxr.github.io/"><img src="https://img.shields.io/badge/Website-robotrainerxr.github.io-0B1530?style=for-the-badge&logo=googlechrome&logoColor=36D4FF" alt="Website"></a>
   <a href="https://arxiv.org/abs/2611.33731"><img src="https://img.shields.io/badge/arXiv-2611.33731-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"></a>
   <a href="https://huggingface.co/RoboTrainerXR"><img src="https://img.shields.io/badge/Hugging_Face-Datasets-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Datasets on Hugging Face"></a>
@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/gameplay.webp" width="100%" alt="Playing RoboTrainerXR on Meta Quest"><br>
+      <img src="assets/gameplay.webp" width="100%" alt="Playing I Am Robot on Meta Quest"><br>
       <b>🎮 You play.</b> Take on missions in mixed reality and guide a robot arm with your hands.
     </td>
     <td width="50%" align="center">
@@ -33,10 +33,10 @@
   <tr>
     <td width="33%" valign="top">
       <h3>🥽 Play</h3>
-      Free demo for Meta Quest 3S, installed by sideloading.<br><br>
-      → <a href="https://github.com/FacedancerM/RoboTrainerXR-Downloads/releases/tag/v0.8.111-code151">Download the demo</a><br>
+      Free demo for Meta Quest: sideload it, or join the test channel.<br><br>
+      → <a href="https://robotrainerxr.github.io/download/">Download the demo</a><br>
       → <a href="https://www.meta.com/s/296noXm9v6">Meta Quest test channel</a><br>
-      → <a href="https://robotrainerxr.github.io/#faq">How to install</a>
+      → <a href="https://robotrainerxr.github.io/download/#zip">How to install</a>
     </td>
     <td width="33%" valign="top">
       <h3>🤗 Data</h3>
@@ -59,4 +59,4 @@
 
 Robot companies and labs: [discuss a data collection pilot](https://iamrobot.world/#apply). Investors and everyone else: [hi@cosmicflow.world](mailto:hi@cosmicflow.world).
 
-<p align="center"><sub>Made by <b>CosmicFlow Technology</b> · RoboTrainerXR is an entry in the Meta VR Start Developer Competition 2026</sub></p>
+<p align="center"><sub>Made by <b>CosmicFlow Technology</b> · I Am Robot (formerly RoboTrainerXR) is an entry in the Meta VR Start Developer Competition 2026</sub></p>
