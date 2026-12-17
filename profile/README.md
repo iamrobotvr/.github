@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://robotrainerxr.github.io/"><img src="assets/hero.svg" width="100%" alt="I Am Robot: teach robots with your hands"></a>
+  <a href="https://iamrobotvr.github.io/"><img src="assets/hero.svg" width="100%" alt="I Am Robot: teach robots with your hands"></a>
 </p>
 
 <p align="center">
-  <a href="https://robotrainerxr.github.io/download/"><img src="https://img.shields.io/badge/Meta_Quest-Free_demo-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Free Meta Quest demo"></a>
-  <a href="https://robotrainerxr.github.io/"><img src="https://img.shields.io/badge/Website-robotrainerxr.github.io-0B1530?style=for-the-badge&logo=googlechrome&logoColor=36D4FF" alt="Website"></a>
+  <a href="https://iamrobotvr.github.io/download/"><img src="https://img.shields.io/badge/Meta_Quest-Free_demo-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Free Meta Quest demo"></a>
+  <a href="https://iamrobotvr.github.io/"><img src="https://img.shields.io/badge/Website-iamrobotvr.github.io-0B1530?style=for-the-badge&logo=googlechrome&logoColor=36D4FF" alt="Website"></a>
   <a href="https://arxiv.org/abs/2611.33731"><img src="https://img.shields.io/badge/arXiv-2611.33731-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"></a>
   <a href="https://huggingface.co/RoboTrainerXR"><img src="https://img.shields.io/badge/Hugging_Face-Datasets-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Datasets on Hugging Face"></a>
   <a href="https://devpost.com/software/robotrainerxr"><img src="https://img.shields.io/badge/Devpost-Meta_VR_Competition-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
@@ -34,23 +34,23 @@
     <td width="33%" valign="top">
       <h3>🥽 Play</h3>
       Free demo for Meta Quest: sideload it, or join the test channel.<br><br>
-      → <a href="https://robotrainerxr.github.io/download/">Download the demo</a><br>
+      → <a href="https://iamrobotvr.github.io/download/">Download the demo</a><br>
       → <a href="https://www.meta.com/s/296noXm9v6">Meta Quest test channel</a><br>
-      → <a href="https://robotrainerxr.github.io/download/#zip">How to install</a>
+      → <a href="https://iamrobotvr.github.io/download/#zip">How to install</a>
     </td>
     <td width="33%" valign="top">
       <h3>🤗 Data</h3>
       2,795 VR demonstrations across 113 LIBERO and RoboEval tasks, in LeRobot format.<br><br>
       → <a href="https://huggingface.co/datasets/RoboTrainerXR/iamrobot-libero-vr">iamrobot-libero-vr</a><br>
       → <a href="https://huggingface.co/datasets/RoboTrainerXR/iamrobot-roboeval-vr">iamrobot-roboeval-vr</a><br>
-      → <a href="https://robotrainerxr.github.io/tasks/">Browse all tasks</a>
+      → <a href="https://iamrobotvr.github.io/tasks/">Browse all tasks</a>
     </td>
     <td width="33%" valign="top">
       <h3>📄 Research</h3>
       <i>RoboJackVR: Turning Robot Tasks into VR Games for Scalable Demonstration Collection</i><br><br>
       → <a href="https://arxiv.org/abs/2611.33731">Read on arXiv</a><br>
-      → <a href="https://robotrainerxr.github.io/research/robojackvr/">Project page</a><br>
-      → <a href="https://robotrainerxr.github.io/results/">Results</a>
+      → <a href="https://iamrobotvr.github.io/research/robojackvr/">Project page</a><br>
+      → <a href="https://iamrobotvr.github.io/results/">Results</a>
     </td>
   </tr>
 </table>
